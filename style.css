@@ -435,11 +435,12 @@ figure {
 }
 
 .exp-card {
-  align-items: flex-start;
-  padding: 1.25rem 1.3rem;
+  align-items: center;
+  text-align: center;
+  padding: 1.75rem 1.75rem 2rem;
   background: rgba(255, 255, 255, 0.55);
-  border-color: rgba(255, 255, 255, 0.8);
-  border-radius: 16px;
+  border: 2px solid rgba(31, 95, 191, 0.35);
+  border-radius: 50% / 22%; /* sudut elips */
   box-shadow: 0 8px 24px rgba(30, 42, 59, 0.10);
   -webkit-backdrop-filter: blur(14px) saturate(150%);
   backdrop-filter: blur(14px) saturate(150%);
@@ -465,7 +466,7 @@ figure {
 @media (prefers-color-scheme: dark) {
   .exp-card {
     background: rgba(29, 36, 48, 0.55);
-    border-color: rgba(255, 255, 255, 0.12);
+    border-color: rgba(122, 167, 255, 0.35);
     box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
   }
 }
