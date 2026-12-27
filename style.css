@@ -6,6 +6,7 @@
   --muted: #5b6676;
   --accent: #1f5fbf;
   --accent-soft: #e6effc;
+  --on-accent: #ffffff;
   --border: #d9dfe8;
   --radius: 10px;
   --space-section: 3.5rem;
@@ -29,6 +30,7 @@
     --muted: #9aa5b5;
     --accent: #7aa7ff;
     --accent-soft: #22304a;
+    --on-accent: #10151d;
     --border: #2b3442;
     --live: #6fd39a;
     --live-bg: #1d3a2b;
@@ -123,7 +125,7 @@ figure {
 
 .brand img {
   display: block;
-  height: 32px;
+  height: 40px;
   width: auto;
 }
 
@@ -185,7 +187,7 @@ figure {
 .btn {
   display: inline-block;
   background: var(--accent);
-  color: #fff;
+  color: var(--on-accent);
   text-decoration: none;
   font-weight: 600;
   padding: 0.7rem 1.4rem;
@@ -221,6 +223,12 @@ figure {
 .hero-figure {
   margin-top: 2rem;
   margin-bottom: 0;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
 }
 
 .summary {
@@ -274,14 +282,6 @@ figure {
   color: var(--muted);
   max-width: 46rem;
   margin-bottom: 1.5rem;
-}
-
-.app-figure {
-  margin-bottom: 1.5rem;
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  overflow: hidden;
-  background: var(--surface);
 }
 
 .group-title {
@@ -486,7 +486,7 @@ figure {
   height: 1.5rem;
   border-radius: 50%;
   background: var(--accent);
-  color: #fff;
+  color: var(--on-accent);
   font-size: 0.8rem;
   font-weight: 700;
 }
@@ -573,18 +573,6 @@ figure {
   gap: var(--space-gap);
 }
 
-.footer-brand {
-  font-weight: 700;
-  margin-bottom: 0.25rem;
-}
-
-.footer-note {
-  color: var(--muted);
-  font-size: 0.9rem;
-  margin: 0;
-  max-width: 32rem;
-}
-
 .footer-nav {
   display: flex;
   flex-wrap: wrap;
@@ -602,6 +590,17 @@ figure {
   color: var(--accent);
 }
 
+/* Header tinggi (menu lebih dari satu baris): jangan sticky agar judul tidak tertutup */
+@media (max-width: 860px) {
+  html {
+    scroll-padding-top: 0;
+  }
+
+  .site-header {
+    position: static;
+  }
+}
+
 /* Ponsel */
 @media (max-width: 600px) {
   body {
@@ -616,7 +615,7 @@ figure {
   .site-nav {
     width: 100%;
     display: grid;
-    grid-template-columns: repeat(5, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 0.25rem;
   }
 

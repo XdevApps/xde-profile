@@ -3,9 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Profil XDE ERP: sistem Enterprise Resource Planning berbasis monorepo dengan portal aplikasi dan modul operasional terintegrasi.">
+  <meta name="description" content="XDE ERP: satu sistem ERP untuk berbagai sektor usaha, dengan modul inti yang terpadu dan asisten AI.">
   <meta name="author" content="Xdev Apps BBG">
   <title>Profil XDE ERP</title>
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="XDE ERP: satu ERP untuk berbagai sektor usaha">
+  <meta property="og:description" content="Pengadaan, gudang, penjualan, keuangan, dan SDM dalam satu sistem, dengan asisten AI.">
   <link rel="icon" href="images/icon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
 </head>
@@ -13,7 +16,7 @@
 
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="#beranda"><img src="images/logo-dark.svg" alt="XDE ERP" height="32" width="72"></a>
+      <a class="brand" href="#beranda"><img src="images/logo-dark.svg" alt="XDE ERP" height="40" width="90"></a>
       <nav class="site-nav" aria-label="Navigasi utama">
         <a href="#portal">Portal</a>
         <a href="#ops">XDE Operasional</a>
@@ -30,11 +33,14 @@
     <section class="hero" id="beranda">
       <div class="container">
         <p class="eyebrow">Profil Sistem</p>
-        <h1>XDE ERP</h1>
-        <p class="lead">Sistem ERP berbasis monorepo yang menyediakan portal aplikasi dan modul operasional terintegrasi.</p>
-        <a class="btn" href="#portal">Lihat Aplikasi</a>
+        <h1>XDE ERP, satu sistem untuk berbagai sektor usaha</h1>
+        <p class="lead">Satukan pengadaan, gudang, penjualan, keuangan, dan SDM dalam satu sistem, dengan modul operasional sesuai jenis usaha dan asisten AI yang membantu pengguna memahami alur kerja.</p>
+        <div class="actions">
+          <a class="btn" href="mailto:xdevappsbbg@gmail.com?subject=Permintaan%20demo%20XDE%20ERP">Minta Demo</a>
+          <a class="btn btn-ghost" href="#portal">Lihat Aplikasi</a>
+        </div>
         <figure class="shot hero-figure">
-          <img src="images/login.png" alt="Halaman masuk XDE ERP dengan tombol Masuk melalui Portal SSO" width="2925" height="1532" loading="eager">
+          <a href="images/login.webp" target="_blank" rel="noopener" title="Perbesar gambar"><img src="images/login.webp" alt="Halaman masuk XDE ERP dengan tombol Masuk melalui Portal SSO" width="2000" height="1044" loading="eager"></a>
         </figure>
       </div>
     </section>
@@ -45,8 +51,33 @@
           <li><span class="stat-value">7</span><span class="stat-label">aplikasi dalam ekosistem</span></li>
           <li><span class="stat-value">4</span><span class="stat-label">aplikasi sudah aktif</span></li>
           <li><span class="stat-value">8</span><span class="stat-label">modul bisnis di XDE Operasional</span></li>
-          <li><span class="stat-value">7</span><span class="stat-label">layar pengaturan Kopilot</span></li>
+          <li><span class="stat-value">9</span><span class="stat-label">menu pengaturan Kopilot</span></li>
         </ul>
+      </div>
+    </section>
+
+    <section class="section" id="sektor">
+      <div class="container">
+        <h2>Untuk Berbagai Sektor</h2>
+        <p class="section-intro">
+          Modul inti dipakai bersama oleh semua lini usaha, dan satu perusahaan dapat menjalankan lebih dari satu lini.
+        </p>
+        <ul class="chips">
+          <li>Agribisnis</li>
+          <li>Pertambangan &amp; Migas</li>
+          <li>Manufaktur</li>
+          <li>Perdagangan &amp; Distribusi</li>
+          <li>Energi &amp; Utilitas</li>
+          <li>Infrastruktur &amp; Properti</li>
+          <li>Keuangan</li>
+          <li>Teknologi &amp; Media</li>
+          <li>Jasa &amp; Layanan Publik</li>
+        </ul>
+        <div class="grid grid-3">
+          <article class="card"><h4>Modul inti</h4><p>Procurement, Inventory, Sales, Finance, Accounting &amp; Tax, serta HR.</p></article>
+          <article class="card"><h4>Modul sesuai jenis usaha</h4><p>Traksi dan Workshop untuk usaha berunit atau bermesin, serta Kebun untuk perkebunan.</p></article>
+          <article class="card"><h4>Dalam rencana pengembangan</h4><p>Modul Tambang, Produksi/Pabrik, dan Perikanan.</p></article>
+        </div>
       </div>
     </section>
 
@@ -55,10 +86,10 @@
         <h2>Portal Aplikasi</h2>
         <p class="section-intro">
           Portal menampilkan aplikasi dinamis sesuai hak akses pengguna. Aplikasi yang belum aktif
-          ditandai <strong>Segera Hadir</strong> atau <strong>Dalam pemeliharaan</strong>.
+          ditandai <strong>Segera Hadir</strong> atau <strong>Akses dibatasi</strong>.
         </p>
         <figure class="shot">
-          <img src="images/portal.png" alt="Dasbor portal XDE ERP dengan kartu aplikasi bisnis dan platform" width="2940" height="1538" loading="lazy">
+          <a href="images/portal.webp" target="_blank" rel="noopener" title="Perbesar gambar"><img src="images/portal.webp" alt="Dasbor portal XDE ERP dengan kartu aplikasi bisnis dan platform" width="2000" height="1039" loading="lazy"></a>
           <figcaption>Dasbor portal yang menampilkan kartu aplikasi sesuai hak akses pengguna.</figcaption>
         </figure>
 
@@ -79,10 +110,10 @@
               <span class="icon" aria-hidden="true">
                 <svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M16 14.5h2"/></svg>
               </span>
-              <span class="badge badge-maint">Dalam pemeliharaan</span>
+              <span class="badge badge-soon">Segera Hadir</span>
             </div>
             <h4>XDE Budget</h4>
-            <p>RKAP dan anggaran operasional. Kerangka modul sudah tersedia.</p>
+            <p>RKAP dan anggaran operasional.</p>
           </article>
           <article class="card">
             <div class="card-head">
@@ -92,7 +123,7 @@
               <span class="badge badge-soon">Segera Hadir</span>
             </div>
             <h4>XDE Insight</h4>
-            <p>Dasbor eksekutif dan konsolidasi analisis. Kerangka modul sudah tersedia.</p>
+            <p>Dasbor eksekutif dan konsolidasi analisis.</p>
           </article>
           <article class="card">
             <div class="card-head">
@@ -102,7 +133,7 @@
               <span class="badge badge-restricted">Akses dibatasi</span>
             </div>
             <h4>XDE SAP</h4>
-            <p>Dasbor integrasi SAP. Kerangka modul sudah tersedia, modul bisnis belum diisi.</p>
+            <p>Dasbor integrasi SAP.</p>
           </article>
         </div>
 
@@ -149,7 +180,7 @@
           Aplikasi operasional inti yang menyatukan delapan modul bisnis dalam satu tempat.
         </p>
         <figure class="shot">
-          <img src="images/xde-operasional.png" alt="Halaman XDE Operasional dengan kartu modul HR, Procurement, Inventory, Finance, Sales, Traksi, Workshop, dan Kebun" width="2940" height="1548" loading="lazy">
+          <a href="images/xde-operasional.webp" target="_blank" rel="noopener" title="Perbesar gambar"><img src="images/xde-operasional.webp" alt="Halaman XDE Operasional dengan kartu modul HR, Procurement, Inventory, Finance, Sales, Traksi, Workshop, dan Kebun" width="2000" height="1046" loading="lazy"></a>
           <figcaption>Halaman XDE Operasional berisi kartu modul bisnis dan menu di sisi kiri.</figcaption>
         </figure>
         <div class="grid grid-4">
@@ -182,8 +213,8 @@
             <p>Jadwal preventive maintenance (PM) berkala, work order (WO) perbaikan unit, pemakaian suku cadang, dan KPI MTTR/MTBF.</p>
           </article>
           <article class="card">
-            <h4>Agronomi</h4>
-            <p>Modul perkebunan: RKH, BKM, panen blok dan TPH, pengiriman SPB, rekonsiliasi timbangan pabrik, dan penutupan HPP TBS. Terhubung dengan aplikasi mobile Flutter yang dapat bekerja offline dan disinkronkan dua arah.</p>
+            <h4>Kebun</h4>
+            <p>RKH, BKM, panen blok dan TPH, pengiriman SPB, rekonsiliasi timbangan pabrik, dan penutupan HPP TBS. Terhubung dengan aplikasi mobile Flutter yang dapat bekerja offline dan disinkronkan dua arah.</p>
           </article>
         </div>
       </div>
@@ -196,7 +227,7 @@
           Asisten AI perusahaan yang membantu pekerjaan sehari-hari di dalam ERP.
         </p>
         <figure class="shot">
-          <img src="images/xde-copilot.png" alt="Halaman XDE Copilot Assistan dengan panel asisten ERP berisi contoh pertanyaan dan permintaan laporan" width="2940" height="1563" loading="lazy">
+          <a href="images/xde-copilot.webp" target="_blank" rel="noopener" title="Perbesar gambar"><img src="images/xde-copilot.webp" alt="Halaman XDE Copilot Assistan dengan panel asisten ERP berisi contoh pertanyaan dan permintaan laporan" width="2000" height="1044" loading="lazy"></a>
           <figcaption>Halaman XDE Copilot Assistan dengan panel asisten ERP di sisi kanan.</figcaption>
         </figure>
         <ul class="feature-list">
@@ -232,7 +263,7 @@
         </p>
 
         <h3 class="group-title">Pengaturan Kopilot</h3>
-        <p>Perilaku, panduan, dan pemantauan Kopilot AI dikelola melalui 7 layar:</p>
+        <p>Perilaku, panduan, dan pemantauan Kopilot AI dikelola melalui 9 menu dalam kategori Setting, Proses, dan Laporan, antara lain:</p>
         <ol class="chips">
           <li>Setelan</li>
           <li>Panduan Alur</li>
@@ -248,19 +279,19 @@
         </p>
 
         <figure class="shot">
-          <img src="images/xde-admin-seting-kopliot.png" alt="Halaman Pengaturan Kopilot dengan menu Setting, Proses, dan Laporan" width="2940" height="1543" loading="lazy">
+          <a href="images/xde-admin-seting-kopliot.webp" target="_blank" rel="noopener" title="Perbesar gambar"><img src="images/xde-admin-seting-kopliot.webp" alt="Halaman Pengaturan Kopilot dengan menu Setting, Proses, dan Laporan" width="2000" height="1053" loading="lazy"></a>
           <figcaption>Halaman Pengaturan Kopilot di menu Admin.</figcaption>
         </figure>
 
         <h3 class="group-title">Master dan Manajemen</h3>
         <figure class="shot">
-          <img src="images/xde-admin-setting-admin.png" alt="Halaman Administrator dengan menu Setting, Monitoring, Proses, dan Laporan" width="2940" height="1542" loading="lazy">
+          <a href="images/xde-admin-setting-admin.webp" target="_blank" rel="noopener" title="Perbesar gambar"><img src="images/xde-admin-setting-admin.webp" alt="Halaman Administrator dengan menu Setting, Monitoring, Proses, dan Laporan" width="2000" height="1050" loading="lazy"></a>
           <figcaption>Halaman Administrator di menu Admin.</figcaption>
         </figure>
         <div class="grid grid-3">
           <article class="card"><h4>Organisasi</h4><p>Struktur Company, Estate, dan Divisi.</p></article>
           <article class="card"><h4>Manajemen Menu</h4><p>Deskripsi menu, tampilan tree, dan ekspor CSV, Excel, atau PDF.</p></article>
-          <article class="card"><h4>Role</h4><p>Matriks izin per menu dengan kolom Semua di depan.</p></article>
+          <article class="card"><h4>Role</h4><p>Matriks izin per menu untuk setiap peran.</p></article>
           <article class="card"><h4>Pengguna</h4><p>Manajemen data pengguna dan laporan daftar pengguna.</p></article>
           <article class="card"><h4>User Akses &amp; Scope</h4><p>Pengaturan akses dan cakupan pengguna.</p></article>
           <article class="card"><h4>Manajemen Aplikasi</h4><p>Katalog 7 aplikasi ekosistem beserta kategori, visibilitas di portal, jumlah pengguna aktif, dan status.</p></article>
@@ -275,7 +306,7 @@
           Alat internal untuk pengembang, bukan aplikasi bisnis. Digunakan untuk membuat dan meninjau menu baru.
         </p>
         <figure class="shot">
-          <img src="images/xde-studio.png" alt="Halaman XDE Studio dengan menu Struktur, Data, Generator, dan Machine Learning" width="2940" height="1538" loading="lazy">
+          <a href="images/xde-studio.webp" target="_blank" rel="noopener" title="Perbesar gambar"><img src="images/xde-studio.webp" alt="Halaman XDE Studio dengan menu Struktur, Data, Generator, dan Machine Learning" width="2000" height="1049" loading="lazy"></a>
           <figcaption>Halaman XDE Studio dengan menu Struktur, Data, Generator, dan Machine Learning.</figcaption>
         </figure>
 
@@ -389,6 +420,7 @@
         <a href="#copilot">XDE Kopilot AI</a>
         <a href="#admin">XDE Admin</a>
         <a href="#studio">XDE Studio</a>
+        <a href="#tentang">Tentang</a>
       </nav>
     </div>
   </footer>
