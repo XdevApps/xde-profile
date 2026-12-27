@@ -705,3 +705,82 @@ figure {
     scroll-behavior: auto;
   }
 }
+
+/* Kerangka elips seragam untuk semua kotak */
+:root {
+  --frame: rgba(31, 95, 191, 0.35);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --frame: rgba(122, 167, 255, 0.35);
+  }
+}
+
+.card,
+.stats li,
+.feature-list li,
+.about {
+  border: 2px solid var(--frame);
+  text-align: center;
+}
+
+.card {
+  align-items: center;
+  border-radius: 50% / 22%;
+  padding: 1.75rem 1.75rem 2rem;
+}
+
+.card-head {
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* Kotak lebar: lengkung tetap agar teks tidak terpotong */
+.stats li,
+.feature-list li {
+  border-radius: 80px / 40px;
+  padding: 1.1rem 2rem;
+}
+
+.about {
+  border-radius: 120px / 60px;
+  padding: 2rem 2.5rem;
+}
+
+.steps li,
+.chips li {
+  border: 2px solid var(--frame);
+  border-radius: 999px;
+}
+
+@media (max-width: 600px) {
+  .card {
+    border-radius: 60px / 40px;
+  }
+
+  .about {
+    align-items: center;
+    border-radius: 60px / 40px;
+    padding: 2rem 1.5rem;
+  }
+
+  .about-actions {
+    justify-content: center;
+  }
+}
+
+/* Tentang pembuat: susun di tengah agar sejajar dalam kerangka elips */
+.about {
+  flex-direction: column;
+  align-items: center;
+}
+
+.about-text {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.about-actions {
+  justify-content: center;
+}
