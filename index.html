@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Profil X-Dee ERP: sistem Enterprise Resource Planning berbasis monorepo dengan portal aplikasi dan modul operasional terintegrasi.">
+  <title>Profil X-Dee ERP</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#beranda">X-Dee ERP</a>
+      <nav class="site-nav" aria-label="Navigasi utama">
+        <a href="#portal">Portal</a>
+        <a href="#ops">X-Dee Ops</a>
+        <a href="#copilot">Kopilot AI</a>
+        <a href="#admin">Admin</a>
+        <a href="#studio">Studio</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero" id="beranda">
+      <div class="container">
+        <p class="eyebrow">Profil Sistem</p>
+        <h1>X-Dee ERP</h1>
+        <p class="lead">
+          X-Dee ERP adalah sistem <em>Enterprise Resource Planning</em> (ERP) berbasis monorepo.
+          Sistem ini menyediakan portal aplikasi dan sejumlah aplikasi ekosistem yang saling terhubung,
+          mulai dari operasional bisnis hingga tata kelola dan pengembangan.
+        </p>
+        <ul class="stats" aria-label="Ringkasan">
+          <li><span class="stat-value">7</span><span class="stat-label">aplikasi dalam ekosistem</span></li>
+          <li><span class="stat-value">4</span><span class="stat-label">aplikasi sudah aktif</span></li>
+          <li><span class="stat-value">8</span><span class="stat-label">modul bisnis di X-Dee Ops</span></li>
+          <li><span class="stat-value">7</span><span class="stat-label">layar pengaturan Kopilot</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="portal">
+      <div class="container">
+        <h2>Portal Aplikasi</h2>
+        <p class="section-intro">
+          Portal menampilkan aplikasi dinamis sesuai hak akses pengguna. Aplikasi yang belum aktif
+          ditandai <strong>Segera Hadir</strong> atau <strong>Dalam pemeliharaan</strong>.
+        </p>
+
+        <h3 class="group-title">Aplikasi Bisnis</h3>
+        <div class="grid">
+          <article class="card">
+            <div class="card-head"><h4>X-Dee Ops</h4><span class="badge badge-live">Aktif</span></div>
+            <p>Aplikasi operasional inti dengan 8 modul bisnis terintegrasi.</p>
+          </article>
+          <article class="card">
+            <div class="card-head"><h4>XDE Budget</h4><span class="badge badge-maint">Dalam pemeliharaan</span></div>
+            <p>RKAP dan anggaran operasional. Kerangka modul sudah tersedia.</p>
+          </article>
+          <article class="card">
+            <div class="card-head"><h4>XDEE Insight</h4><span class="badge badge-soon">Segera Hadir</span></div>
+            <p>Dasbor eksekutif dan konsolidasi analisis. Kerangka modul sudah tersedia.</p>
+          </article>
+          <article class="card">
+            <div class="card-head"><h4>XDE SAP</h4><span class="badge badge-restricted">Akses dibatasi</span></div>
+            <p>Dasbor integrasi SAP. Kerangka modul sudah tersedia, modul bisnis belum diisi.</p>
+          </article>
+        </div>
+
+        <h3 class="group-title">Platform &amp; Tata Kelola</h3>
+        <div class="grid">
+          <article class="card">
+            <div class="card-head"><h4>X-Dee Copilot AI</h4><span class="badge badge-live">Aktif</span></div>
+            <p>Asisten AI perusahaan yang membantu pengguna memahami alur sistem, meminta laporan, dan mencari dokumen internal.</p>
+          </article>
+          <article class="card">
+            <div class="card-head"><h4>X-Dee Admin</h4><span class="badge badge-live">Aktif</span></div>
+            <p>Pusat pengelolaan pengguna, organisasi, menu, peran, dan pengaturan Kopilot.</p>
+          </article>
+          <article class="card">
+            <div class="card-head"><h4>X-Dee Studio</h4><span class="badge badge-live">Aktif</span></div>
+            <p>Alat internal pengembang untuk membuat pratinjau kode menu dari struktur tabel.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="ops">
+      <div class="container">
+        <h2>X-Dee Ops</h2>
+        <p class="section-intro">
+          Aplikasi operasional inti yang menyatukan delapan modul bisnis dalam satu tempat.
+        </p>
+        <div class="grid">
+          <article class="card">
+            <h4>HR</h4>
+            <p>Manajemen karyawan, absensi, cuti, izin sakit, klaim kesehatan, perjalanan dinas, payroll, dan laporan.</p>
+          </article>
+          <article class="card">
+            <h4>Procurement</h4>
+            <p>Purchase requisition (PR), purchase order (PO), goods receipt (GRN), retur, daftar harga, matriks persetujuan, three-way match, dan penutupan PO.</p>
+          </article>
+          <article class="card">
+            <h4>Inventory</h4>
+            <p>Produk, gudang, bin, satuan (UOM), transfer stok, stock opname, closing, freeze, dan rekalkulasi valuasi.</p>
+          </article>
+          <article class="card">
+            <h4>Finance, Accounting &amp; Tax</h4>
+            <p>Bagan akun Indonesia, jurnal umum, AR/AP, kas dan bank, pajak serta e-Faktur, aset tetap dan penyusutan, closing periode, serta laporan neraca, laba rugi, dan trial balance.</p>
+          </article>
+          <article class="card">
+            <h4>Sales</h4>
+            <p>Alur pesanan dari DRAFT, CONFIRMED, PAID, hingga CANCELLED, delivery order, kontrak, credit check, billing AR, dan timbangan (weighbridge).</p>
+          </article>
+          <article class="card">
+            <h4>Traksi</h4>
+            <p>Pengelolaan kendaraan, unit alat, BBM, dan deteksi anomali.</p>
+          </article>
+          <article class="card">
+            <h4>Workshop</h4>
+            <p>Jadwal preventive maintenance (PM) berkala, work order (WO) perbaikan unit, pemakaian suku cadang, dan KPI MTTR/MTBF.</p>
+          </article>
+          <article class="card">
+            <h4>Agronomi</h4>
+            <p>Modul perkebunan: RKH, BKM, panen blok dan TPH, pengiriman SPB, rekonsiliasi timbangan pabrik, dan penutupan HPP TBS. Terhubung dengan aplikasi mobile Flutter yang dapat bekerja offline dan disinkronkan dua arah.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="copilot">
+      <div class="container">
+        <h2>X-Dee Copilot AI</h2>
+        <p class="section-intro">
+          Asisten AI perusahaan yang membantu pekerjaan sehari-hari di dalam ERP.
+        </p>
+        <ul class="feature-list">
+          <li>
+            <h4>Tanya alur sistem dan katalog menu</h4>
+            <p>Menjawab langkah penggunaan modul ERP dan daftar fitur yang tersedia untuk pengguna.</p>
+          </li>
+          <li>
+            <h4>Minta dan cetak laporan</h4>
+            <p>Membuat laporan yang tersedia sesuai hak akses pengguna.</p>
+          </li>
+          <li>
+            <h4>Prediksi berbasis ML</h4>
+            <p>Mendukung prediksi permintaan, risiko maintenance, yield panen, dan anomali.</p>
+          </li>
+          <li>
+            <h4>Pencarian dokumen internal</h4>
+            <p>Menelusuri dokumen arsitektur dan panduan internal.</p>
+          </li>
+          <li>
+            <h4>Persetujuan manusia</h4>
+            <p>Aksi yang mengubah data atau membuat draf menunggu persetujuan pengguna sebelum dilanjutkan.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="admin">
+      <div class="container">
+        <h2>X-Dee Admin</h2>
+        <p class="section-intro">
+          Pusat pengelolaan identitas pengguna, struktur organisasi, menu, peran, dan konfigurasi Kopilot.
+        </p>
+
+        <h3 class="group-title">Pengaturan Kopilot</h3>
+        <p>Perilaku, panduan, dan pemantauan Kopilot AI dikelola melalui 7 layar:</p>
+        <ol class="chips">
+          <li>Setelan</li>
+          <li>Panduan Alur</li>
+          <li>Pesan Sistem</li>
+          <li>Aturan Kopilot</li>
+          <li>Kamus Pencarian</li>
+          <li>Riwayat Penggunaan</li>
+          <li>Sesi Percakapan</li>
+        </ol>
+        <p class="note">
+          Aturan Kopilot mendukung pengelompokan (Wajib, Diagram, Analitik, Rumus) dan alur
+          <strong>buat draf lalu disetujui</strong>.
+        </p>
+
+        <h3 class="group-title">Master dan Manajemen</h3>
+        <div class="grid">
+          <article class="card"><h4>Organisasi</h4><p>Struktur Company, Estate, dan Divisi.</p></article>
+          <article class="card"><h4>Manajemen Menu</h4><p>Deskripsi menu, tampilan tree, dan ekspor CSV, Excel, atau PDF.</p></article>
+          <article class="card"><h4>Role</h4><p>Matriks izin per menu dengan kolom Semua di depan.</p></article>
+          <article class="card"><h4>Pengguna</h4><p>Manajemen data pengguna dan laporan daftar pengguna.</p></article>
+          <article class="card"><h4>User Akses &amp; Scope</h4><p>Pengaturan akses dan cakupan pengguna.</p></article>
+          <article class="card"><h4>Manajemen Aplikasi</h4><p>Katalog 7 aplikasi ekosistem beserta kategori, visibilitas di portal, jumlah pengguna aktif, dan status.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="studio">
+      <div class="container">
+        <h2>X-Dee Studio</h2>
+        <p class="section-intro">
+          Alat internal untuk pengembang, bukan aplikasi bisnis. Digunakan untuk membuat dan meninjau menu baru.
+        </p>
+
+        <h3 class="group-title">Generator Menu</h3>
+        <ol class="steps">
+          <li><span>Lokasi</span></li>
+          <li><span>Tabel</span></li>
+          <li><span>Atur Field</span></li>
+          <li><span>Hasil Kode</span></li>
+          <li><span>Riwayat</span></li>
+        </ol>
+        <ul class="feature-list">
+          <li>
+            <h4>Dua mode</h4>
+            <p>Generate Baru untuk menu baru, dan Redesain untuk memperbarui menu yang sudah ada.</p>
+          </li>
+          <li>
+            <h4>Pratinjau kode</h4>
+            <p>Menghasilkan pratinjau kode dari struktur tabel. Riwayat setiap pembuatan tersimpan.</p>
+          </li>
+          <li>
+            <h4>Struktur data dan API</h4>
+            <p>Menampilkan struktur tabel dan kontrak API untuk membantu pengembang.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Halaman ini adalah ringkasan fungsi X-Dee ERP. Detail teknis dan keamanan sistem sengaja tidak ditampilkan.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
