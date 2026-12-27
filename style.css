@@ -401,6 +401,75 @@ figure {
   background: var(--restricted-bg);
 }
 
+/* Pengalaman: kartu kaca (glassmorphism) */
+.exp-grid {
+  position: relative;
+  isolation: isolate;
+  margin-top: 1.25rem;
+}
+
+/* Gradasi di belakang kartu agar efek kaca terlihat */
+.exp-grid::before {
+  content: "";
+  position: absolute;
+  inset: -2rem 0;
+  z-index: -1;
+  background:
+    radial-gradient(circle at 12% 20%, rgba(31, 95, 191, 0.35), transparent 32%),
+    radial-gradient(circle at 55% 75%, rgba(120, 80, 220, 0.28), transparent 34%),
+    radial-gradient(circle at 90% 25%, rgba(20, 165, 165, 0.30), transparent 30%);
+  filter: blur(20px);
+  pointer-events: none;
+}
+
+@media (min-width: 600px) {
+  .exp-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 900px) {
+  .exp-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.exp-card {
+  align-items: flex-start;
+  padding: 1.25rem 1.3rem;
+  background: rgba(255, 255, 255, 0.55);
+  border-color: rgba(255, 255, 255, 0.8);
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(30, 42, 59, 0.10);
+  -webkit-backdrop-filter: blur(14px) saturate(150%);
+  backdrop-filter: blur(14px) saturate(150%);
+}
+
+.card .exp-period {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--accent);
+  background: var(--accent-soft);
+  border-radius: 999px;
+  padding: 0.15rem 0.7rem;
+  margin-bottom: 0.85rem;
+}
+
+.card .exp-role {
+  color: var(--text);
+  font-weight: 600;
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  .exp-card {
+    background: rgba(29, 36, 48, 0.55);
+    border-color: rgba(255, 255, 255, 0.12);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+  }
+}
+
 /* Lists */
 .feature-list {
   list-style: none;
